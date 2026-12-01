@@ -1,0 +1,132 @@
+{
+  "42": {
+    "NEFCLASS": {
+      "n_sets": 2,
+      "max_rules": 8,
+      "partition": "quantile",
+      "class_weight": "balanced"
+    },
+    "ANFIS": {
+      "n_rules": 2,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "MLP": {
+      "hidden": 16,
+      "weight_decay": 0.0001,
+      "pos_weight": "balanced"
+    },
+    "LogisticRegression": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "DecisionTree": {
+      "max_depth": 5,
+      "class_weight": "balanced"
+    }
+  },
+  "43": {
+    "NEFCLASS": {
+      "n_sets": 3,
+      "max_rules": 2,
+      "partition": "range",
+      "class_weight": "balanced"
+    },
+    "ANFIS": {
+      "n_rules": 4,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "MLP": {
+      "hidden": 32,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "LogisticRegression": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "DecisionTree": {
+      "max_depth": 4,
+      "class_weight": "balanced"
+    }
+  },
+  "44": {
+    "NEFCLASS": {
+      "n_sets": 3,
+      "max_rules": 2,
+      "partition": "range",
+      "class_weight": "balanced"
+    },
+    "ANFIS": {
+      "n_rules": 3,
+      "weight_decay": 0.0001,
+      "pos_weight": "balanced"
+    },
+    "MLP": {
+      "hidden": 4,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "LogisticRegression": {
+      "C": 10,
+      "class_weight": "balanced"
+    },
+    "DecisionTree": {
+      "max_depth": 5,
+      "class_weight": "balanced"
+    }
+  },
+  "45": {
+    "NEFCLASS": {
+      "n_sets": 3,
+      "max_rules": 2,
+      "partition": "range",
+      "class_weight": "balanced"
+    },
+    "ANFIS": {
+      "n_rules": 2,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "MLP": {
+      "hidden": 32,
+      "weight_decay": 0.0001,
+      "pos_weight": "balanced"
+    },
+    "LogisticRegression": {
+      "C": 0.01,
+      "class_weight": "balanced"
+    },
+    "DecisionTree": {
+      "max_depth": 5,
+      "class_weight": "balanced"
+    }
+  },
+  "46": {
+    "NEFCLASS": {
+      "n_sets": 2,
+      "max_rules": 2,
+      "partition": "quantile",
+      "class_weight": "balanced"
+    },
+    "ANFIS": {
+      "n_rules": 2,
+      "weight_decay": 0.0001,
+      "pos_weight": "balanced"
+    },
+    "MLP": {
+      "hidden": 8,
+      "weight_decay": 0.001,
+      "pos_weight": "balanced"
+    },
+    "LogisticRegression": {
+      "C": 1,
+      "class_weight": "balanced"
+    },
+    "DecisionTree": {
+      "max_depth": 4,
+      "class_weight": "balanced"
+    }
+  }
+}

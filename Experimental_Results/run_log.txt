@@ -1,0 +1,33 @@
+seed 42 NEFCLASS           best={'n_sets': 2, 'max_rules': 8, 'partition': 'quantile', 'class_weight': 'balanced'} cvF1=0.684 test acc=0.721 F1=0.632 AUC=0.809 (21s)
+seed 42 ANFIS              best={'n_rules': 2, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.702 test acc=0.734 F1=0.672 AUC=0.780 (12s)
+seed 42 MLP                best={'hidden': 16, 'weight_decay': 0.0001, 'pos_weight': 'balanced'} cvF1=0.673 test acc=0.708 F1=0.640 AUC=0.783 (5s)
+seed 42 LogisticRegression best={'C': 0.1, 'class_weight': 'balanced'} cvF1=0.682 test acc=0.708 F1=0.615 AUC=0.810 (0s)
+seed 42 DecisionTree       best={'max_depth': 5, 'class_weight': 'balanced'} cvF1=0.661 test acc=0.727 F1=0.611 AUC=0.771 (0s)
+seed 43 NEFCLASS           best={'n_sets': 3, 'max_rules': 2, 'partition': 'range', 'class_weight': 'balanced'} cvF1=0.641 test acc=0.779 F1=0.721 AUC=0.859 (18s)
+seed 43 ANFIS              best={'n_rules': 4, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.692 test acc=0.766 F1=0.727 AUC=0.852 (9s)
+seed 43 MLP                best={'hidden': 32, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.670 test acc=0.792 F1=0.719 AUC=0.844 (5s)
+seed 43 LogisticRegression best={'C': 0.1, 'class_weight': 'balanced'} cvF1=0.641 test acc=0.799 F1=0.735 AUC=0.881 (0s)
+seed 43 DecisionTree       best={'max_depth': 4, 'class_weight': 'balanced'} cvF1=0.666 test acc=0.773 F1=0.706 AUC=0.785 (0s)
+seed 44 NEFCLASS           best={'n_sets': 3, 'max_rules': 2, 'partition': 'range', 'class_weight': 'balanced'} cvF1=0.659 test acc=0.727 F1=0.650 AUC=0.807 (17s)
+seed 44 ANFIS              best={'n_rules': 3, 'weight_decay': 0.0001, 'pos_weight': 'balanced'} cvF1=0.684 test acc=0.747 F1=0.667 AUC=0.811 (13s)
+seed 44 MLP                best={'hidden': 4, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.687 test acc=0.766 F1=0.690 AUC=0.826 (7s)
+seed 44 LogisticRegression best={'C': 10, 'class_weight': 'balanced'} cvF1=0.669 test acc=0.786 F1=0.697 AUC=0.837 (0s)
+seed 44 DecisionTree       best={'max_depth': 5, 'class_weight': 'balanced'} cvF1=0.659 test acc=0.766 F1=0.723 AUC=0.816 (0s)
+seed 45 NEFCLASS           best={'n_sets': 3, 'max_rules': 2, 'partition': 'range', 'class_weight': 'balanced'} cvF1=0.657 test acc=0.753 F1=0.689 AUC=0.787 (19s)
+seed 45 ANFIS              best={'n_rules': 2, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.677 test acc=0.753 F1=0.689 AUC=0.837 (9s)
+seed 45 MLP                best={'hidden': 32, 'weight_decay': 0.0001, 'pos_weight': 'balanced'} cvF1=0.676 test acc=0.734 F1=0.661 AUC=0.827 (4s)
+seed 45 LogisticRegression best={'C': 0.01, 'class_weight': 'balanced'} cvF1=0.654 test acc=0.747 F1=0.649 AUC=0.844 (0s)
+seed 45 DecisionTree       best={'max_depth': 5, 'class_weight': 'balanced'} cvF1=0.667 test acc=0.727 F1=0.632 AUC=0.810 (0s)
+seed 46 NEFCLASS           best={'n_sets': 2, 'max_rules': 2, 'partition': 'quantile', 'class_weight': 'balanced'} cvF1=0.659 test acc=0.721 F1=0.645 AUC=0.790 (18s)
+seed 46 ANFIS              best={'n_rules': 2, 'weight_decay': 0.0001, 'pos_weight': 'balanced'} cvF1=0.681 test acc=0.799 F1=0.748 AUC=0.869 (11s)
+seed 46 MLP                best={'hidden': 8, 'weight_decay': 0.001, 'pos_weight': 'balanced'} cvF1=0.665 test acc=0.779 F1=0.712 AUC=0.864 (6s)
+seed 46 LogisticRegression best={'C': 1, 'class_weight': 'balanced'} cvF1=0.665 test acc=0.753 F1=0.672 AUC=0.848 (0s)
+seed 46 DecisionTree       best={'max_depth': 4, 'class_weight': 'balanced'} cvF1=0.651 test acc=0.773 F1=0.720 AUC=0.830 (0s)
+                    accuracy_mean  accuracy_std  precision_mean  precision_std  recall_mean  recall_std  f1_mean  f1_std  macro_f1_mean  macro_f1_std  specificity_mean  specificity_std  roc_auc_mean  roc_auc_std
+model                                                                                                                                                                                                              
+ANFIS                       0.760         0.025           0.622          0.027        0.804       0.066    0.700   0.036          0.750         0.027             0.736            0.030         0.830        0.035
+DecisionTree                0.753         0.024           0.622          0.018        0.752       0.110    0.678   0.053          0.739         0.032             0.754            0.030         0.803        0.024
+LogisticRegression          0.758         0.036           0.641          0.048        0.711       0.053    0.674   0.046          0.741         0.037             0.784            0.037         0.844        0.025
+MLP                         0.756         0.035           0.629          0.048        0.752       0.017    0.684   0.034          0.743         0.033             0.758            0.048         0.829        0.030
+NEFCLASS                    0.740         0.026           0.605          0.027        0.744       0.051    0.667   0.037          0.727         0.028             0.738            0.015         0.810        0.029
+total 175s

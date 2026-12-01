@@ -1,0 +1,17 @@
+metric,model,reference,mean_difference,t_statistic,p_value
+f1,ANFIS,NEFCLASS,0.0331,1.759,0.153
+f1,MLP,NEFCLASS,0.017,1.03,0.361
+f1,LogisticRegression,NEFCLASS,0.0064,0.407,0.705
+f1,DecisionTree,NEFCLASS,0.0109,0.408,0.704
+accuracy,ANFIS,NEFCLASS,0.0195,1.246,0.281
+accuracy,MLP,NEFCLASS,0.0156,1.046,0.354
+accuracy,LogisticRegression,NEFCLASS,0.0182,1.393,0.236
+accuracy,DecisionTree,NEFCLASS,0.013,0.904,0.417
+recall,ANFIS,NEFCLASS,0.0593,2.297,0.083
+recall,MLP,NEFCLASS,0.0074,0.32,0.765
+recall,LogisticRegression,NEFCLASS,-0.0333,-1.686,0.167
+recall,DecisionTree,NEFCLASS,0.0074,0.144,0.893
+roc_auc,ANFIS,NEFCLASS,0.0194,0.986,0.38
+roc_auc,MLP,NEFCLASS,0.0184,1.015,0.367
+roc_auc,LogisticRegression,NEFCLASS,0.0336,3.148,0.035
+roc_auc,DecisionTree,NEFCLASS,-0.0079,-0.379,0.724

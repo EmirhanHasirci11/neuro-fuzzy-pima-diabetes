@@ -1,0 +1,2 @@
+R1: IF Pregnancies is small AND Glucose is medium AND Age is small THEN no diabetes
+R2: IF Glucose is large AND BMI is medium AND Age is medium THEN diabetes
